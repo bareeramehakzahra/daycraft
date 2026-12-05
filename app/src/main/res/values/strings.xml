@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Daycraft</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_tagline">Shape every day with calm clarity.</string>
+    <string name="auth_subtitle">Time-block your priorities, track daily rhythm, and keep your tasks synced across devices.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_hero_cd">Sunlit wooden desk with daily planner and coffee cup</string>
+    <string name="auth_feature_blocks">Time-blocked schedule for Morning, Afternoon, and Evening</string>
+    <string name="auth_feature_rhythm">Visual 7-day rhythm insights and streak momentum</string>
+    <string name="auth_feature_sync">Private cloud sync tied to your Google account</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_rhythm">Rhythm</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+
+    <!-- Today Screen -->
+    <string name="today_label">Today</string>
+    <string name="tomorrow_label">Tomorrow</string>
+    <string name="yesterday_label">Yesterday</string>
+    <string name="jump_to_today">Back to Today</string>
+    <string name="new_task_fab">New task</string>
+    <string name="daily_progress_title">Daily Momentum</string>
+    <string name="tasks_completed_format">%1$d of %2$d done</string>
+    <string name="daily_goal_format">Goal: %1$d</string>
+    <string name="focus_left_format">%1$s left</string>
+    <string name="all_caught_up">All done</string>
+    <string name="high_priority_count_format">%1$d high priority</string>
+    <string name="filter_all">All</string>
+    <string name="toggle_completed_hide">Hide done</string>
+    <string name="toggle_completed_show">Show done</string>
+    <string name="clear_done_action">Clear done</string>
+    <string name="empty_day_title">A clear canvas awaits</string>
+    <string name="empty_day_subtitle">Tap “New task” to plan your morning, afternoon, or evening blocks.</string>
+    <string name="empty_day_art_cd">Calm morning windowsill with potted olive sprig and closed linen planner</string>
+    <string name="empty_filter_title">No matching tasks</string>
+    <string name="empty_filter_subtitle">Try switching categories or showing completed tasks.</string>
+    <string name="error_retry">Retry</string>
+    <string name="move_to_tomorrow_cd">Move task to tomorrow</string>
+    <string name="move_to_today_action">Move to Today</string>
+    <string name="delete_task_cd">Delete task</string>
+    <string name="complete_task_cd">Mark task complete</string>
+    <string name="uncomplete_task_cd">Mark task incomplete</string>
+
+    <!-- Time Blocks -->
+    <string name="block_morning">Morning</string>
+    <string name="block_afternoon">Afternoon</string>
+    <string name="block_evening">Evening</string>
+    <string name="block_anytime">Anytime</string>
+
+    <!-- Priorities -->
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+
+    <!-- Categories -->
+    <string name="category_work">Work</string>
+    <string name="category_personal">Personal</string>
+    <string name="category_health">Health</string>
+    <string name="category_errands">Errands</string>
+    <string name="category_focus">Focus</string>
+
+    <!-- Task Editor -->
+    <string name="editor_new_task">New Daily Task</string>
+    <string name="editor_edit_task">Edit Task</string>
+    <string name="editor_title_label">What needs doing?</string>
+    <string name="editor_title_placeholder">e.g. Draft Q4 design brief</string>
+    <string name="editor_notes_label">Notes (optional)</string>
+    <string name="editor_notes_placeholder">Key details, links, or checklist…</string>
+    <string name="editor_date_label">Scheduled day</string>
+    <string name="editor_time_block_label">Time of day</string>
+    <string name="editor_due_time_label">Specific time</string>
+    <string name="editor_due_time_none">No fixed time</string>
+    <string name="editor_due_time_pick">Pick time</string>
+    <string name="editor_due_time_clear">Clear</string>
+    <string name="editor_duration_label">Focus duration</string>
+    <string name="editor_priority_label">Priority</string>
+    <string name="editor_category_label">Category</string>
+    <string name="editor_save_task">Save task</string>
+    <string name="editor_create_task">Add to day</string>
+    <string name="editor_delete_task">Delete task</string>
+    <string name="editor_title_error">Please enter a task title (max 140 characters).</string>
+    <string name="editor_prev_day_cd">Previous day</string>
+    <string name="editor_next_day_cd">Next day</string>
+    <string name="time_picker_confirm">Set time</string>
+    <string name="time_picker_cancel">Cancel</string>
+
+    <!-- Rhythm Screen -->
+    <string name="rhythm_title">Your Rhythm</string>
+    <string name="rhythm_subtitle">Seven-day consistency and focus balance</string>
+    <string name="rhythm_streak_label">Day Streak</string>
+    <string name="rhythm_completed_week_label">Done (7d)</string>
+    <string name="rhythm_completion_rate_label">Rate</string>
+    <string name="rhythm_weekly_chart_title">Last 7 Days</string>
+    <string name="rhythm_legend_done">Completed</string>
+    <string name="rhythm_legend_planned">Planned</string>
+    <string name="rhythm_overdue_title">Unfinished Carryover</string>
+    <string name="rhythm_overdue_subtitle">Tasks from earlier days waiting to be rescheduled</string>
+    <string name="rhythm_overdue_empty">Nothing overdue — you are right on track.</string>
+    <string name="rhythm_category_title">Focus Balance</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile &amp; Routine</string>
+    <string name="profile_daily_goal_title">Daily Task Goal</string>
+    <string name="profile_daily_goal_subtitle">Target completions to light up your daily ring</string>
+    <string name="profile_intention_title">Daily Intention</string>
+    <string name="profile_intention_placeholder">e.g. Protect deep work before noon</string>
+    <string name="profile_save_preferences">Save preferences</string>
+    <string name="profile_preferences_saved">Preferences saved</string>
+    <string name="profile_decrease_goal_cd">Decrease daily goal</string>
+    <string name="profile_increase_goal_cd">Increase daily goal</string>
+    <string name="profile_sign_out">Sign out</string>
+    <string name="profile_total_tasks_label">Total Tasks</string>
+    <string name="profile_total_done_label">Completed</string>
+    <string name="profile_cloud_sync_badge">Cloud sync active</string>
+
+    <!-- Feedback -->
+    <string name="feedback_task_added">Task added to your day</string>
+    <string name="feedback_task_updated">Task updated</string>
+    <string name="feedback_task_deleted">Task removed</string>
+    <string name="feedback_moved_today">Moved to Today</string>
+    <string name="feedback_moved_tomorrow">Moved to Tomorrow</string>
+    <string name="feedback_cleared_done">Cleared completed tasks</string>
+</resources>

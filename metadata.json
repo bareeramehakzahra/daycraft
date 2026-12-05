@@ -1,0 +1,6 @@
+{
+  "name": "Daycraft",
+  "description": "A daily task manager with time-blocked planning, priorities, categories, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

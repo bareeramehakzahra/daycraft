@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user's daily planning preferences and intention.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name shown in greetings (1 to 100 chars)."
+        },
+        "dailyGoal": {
+          "type": "integer",
+          "description": "Target number of completed tasks per day (1 to 30)."
+        },
+        "dailyIntention": {
+          "type": "string",
+          "description": "Optional short daily focus mantra or intention (0 to 200 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp submitted via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp submitted via FieldValue.serverTimestamp() on every write."
+        }
+      },
+      "required": ["userId", "displayName", "dailyGoal", "createdAt", "updatedAt"]
+    },
+    "DailyTask": {
+      "title": "DailyTask",
+      "description": "A single scheduled daily task belonging to an authenticated user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID matching parent users/{userId}."
+        },
+        "title": {
+          "type": "string",
+          "description": "Task title (1 to 140 chars)."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional task notes or context (0 to 500 chars)."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "Scheduled calendar date in ISO YYYY-MM-DD format."
+        },
+        "timeBlock": {
+          "type": "string",
+          "enum": ["MORNING", "AFTERNOON", "EVENING", "ANYTIME"],
+          "description": "Time-of-day section for the task."
+        },
+        "dueTime": {
+          "type": "string",
+          "description": "Optional specific scheduled time in 24-hour HH:mm format."
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "description": "Estimated focus duration in minutes (5 to 480)."
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["LOW", "MEDIUM", "HIGH"],
+          "description": "Task priority level."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["WORK", "PERSONAL", "HEALTH", "ERRANDS", "FOCUS"],
+          "description": "Task category label."
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the task has been completed."
+        },
+        "completedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional server timestamp submitted via FieldValue.serverTimestamp() when completed."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp submitted via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp submitted via FieldValue.serverTimestamp() on every write."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "dateKey",
+        "timeBlock",
+        "durationMinutes",
+        "priority",
+        "category",
+        "completed",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user daily planner profile and preferences isolated to the owner."
+    },
+    "/users/{userId}/tasks/{taskId}": {
+      "schema": { "$ref": "#/entities/DailyTask" },
+      "description": "User-scoped daily tasks subcollection isolated to the owner."
+    }
+  }
+}
